@@ -56,9 +56,9 @@ def carregar_dades():  # Funció per carregar les dades
             reg["age"] = None if pd.isna(reg["age"]) else float(reg["age"])
             reg["fare"] = None if pd.isna(reg["fare"]) else float(reg["fare"])
         db = registres
-        print(f"[OK] S'han carregat {len(db)} registres correctament des de '{CSV_FILE}'.")
+        print(f"✅ S'han carregat {len(db)} registres correctament des de '{CSV_FILE}'.")
     except Exception as e:
-        print(f"\n[ERROR CRÍTIC] Error en llegir o processar '{CSV_FILE}': {e}\n")
+        print(f"❌ Error en llegir o processar '{CSV_FILE}': {e}\n")
         sys.exit(1)
 
 carregar_dades()
