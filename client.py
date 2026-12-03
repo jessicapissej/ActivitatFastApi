@@ -15,7 +15,7 @@ def executar_client():
         total_esperat = info["total_registres"]
         print(f"   -> Connexió correcta. Registres totals al servidor: {total_esperat}")
     except requests.exceptions.RequestException as e:
-        print(f"   [ERROR] No s'ha pogut connectar amb el servidor: {e}")
+        print(f"❌ No s'ha pogut connectar amb el servidor: {e}")
         return
 
     tots_els_registres = []
@@ -66,7 +66,7 @@ def executar_client():
     fig, (ax1, ax2, ax3) = plt.subplots(1, 3, figsize=(18, 6))
     fig.suptitle("Anàlisi del Dataset Titanic (Dades via FastAPI)", fontsize=15, fontweight="bold")
 
-    # --- NOVA AGREGACIÓ: MORTALITAT PER FRANJA D'EDAT ---
+    # ------------------ NOVA AGREGACIÓ: MORTALITAT PER FRANJA D'EDAT ---------------------
     # Creem grups d'edat: Infants (0-12), Joves (13-25), Adults (26-50), Gent Gran (51+)
     franges = [0, 12, 25, 50, 120]
     etiquetes = ["Infants (0-12)", "Joves (13-25)", "Adults (26-50)", "Gent Gran (51+)"]
